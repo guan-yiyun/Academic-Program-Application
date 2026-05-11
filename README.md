@@ -1,2 +1,14 @@
-# Academic-Program-Application
-Advise on and draft application materials for academic degree programs, especially MA, MPhil, PhD, MDiv, STM, ThM, MFA, and other graduate degree programs. Use this skill when the user asks about academic program applications, graduate school applications, PhD applications, MA applications etc
+## What this skill does
+
+This Codex skill helps users prepare application materials for academic degree programs, especially MA, MPhil, PhD, MDiv, STM, ThM, MFA, and other graduate programs.
+
+It can assist with:
+
+- Statement of Purpose / Personal Statement
+- CV revision
+- Writing sample strategy
+- Program-fit analysis
+- Supervisor / faculty fit
+- Application timeline planning
+- International student considerations
+- Funding and scholarship concerns
